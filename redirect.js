@@ -35,6 +35,12 @@ const redirects = {
         base: "https://deltarune.wiki",
         wiki: "/w/"
     },
+
+    "feed-the-beast.fandom.com": {
+        base: "https://ftbwiki.org",
+        wiki: "/"
+    },
+
     "terraria.fandom.com": { base: "https://terraria.wiki.gg" },
     "calamitymod.fandom.com": { base: "https://calamitymod.wiki.gg" },
     "thoriummod.fandom.com": { base: "https://thoriummod.wiki.gg" },
@@ -46,7 +52,10 @@ const redirects = {
     "teamfortress.fandom.com": { base: "https://wiki.teamfortress.com" },
     "wowpedia.fandom.com": { base: "https://warcraft.wiki.gg" },
     "pathofexile.fandom.com": { base: "https://www.poewiki.net" },
-    "riskofrain2.fandom.com": { base: "https://riskofrain2.wiki.gg" }
+    "riskofrain2.fandom.com": { base: "https://riskofrain2.wiki.gg" },
+
+    "create.fandom.com" : {base: "https://createmodminecraft.miraheze.org"},
+
 }
 const urlFilters = Object.keys(redirects).map(
     host => `*://${host}/*`
