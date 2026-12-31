@@ -30,3 +30,4 @@ This extension works with the following wikis:
 * A Hat In Time
 * Minecraft Create Mod
 * Minecraft FTB Wiki
+* Satisfactory

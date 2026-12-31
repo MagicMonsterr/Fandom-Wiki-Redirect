@@ -53,9 +53,9 @@ const redirects = {
     "wowpedia.fandom.com": { base: "https://warcraft.wiki.gg" },
     "pathofexile.fandom.com": { base: "https://www.poewiki.net" },
     "riskofrain2.fandom.com": { base: "https://riskofrain2.wiki.gg" },
-
-    "ahatintime.fandom.com":{base: "https://ahatintime.wiki.gg"},
-    "create.fandom.com" : {base: "https://createmodminecraft.miraheze.org"}
+    "ahatintime.fandom.com": { base: "https://ahatintime.wiki.gg" },
+    "create.fandom.com": { base: "https://createmodminecraft.miraheze.org" },
+    "satisfactory.fandom.com": { base: "https://satisfactory.wiki.gg" }
 
 }
 const urlFilters = Object.keys(redirects).map(
