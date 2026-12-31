@@ -27,3 +27,6 @@ This extension works with the following wikis:
 * World of Warcraft
 * Path of Exile
 * Risk of Rain 2
+* A Hat In Time
+* Minecraft Create Mod
+* Minecraft FTB Wiki
